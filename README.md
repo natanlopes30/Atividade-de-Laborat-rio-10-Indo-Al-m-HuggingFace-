@@ -1,0 +1,1 @@
+# Atividade-de-Laborat-rio-10-Indo-Al-m-HuggingFace-
